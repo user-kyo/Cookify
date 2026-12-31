@@ -1,0 +1,1712 @@
+[
+  {
+    "Name": "Corned Beef Omelet",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "20 Minutes",
+    "Description": "A Savory Filipino Breakfast Dish Combining Saut\u00E9ed Corned Beef With Eggs And Green Onions.",
+    "Ingredients": [
+      {
+        "Name": "Corned Beef",
+        "Quantity": "12 Ounces"
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": "3 Pieces"
+      },
+      {
+        "Name": "Onion",
+        "Quantity": "1 Piece"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "4 Cloves"
+      },
+      {
+        "Name": "Green Onion",
+        "Quantity": "\u00BE Cup, Chopped"
+      },
+      {
+        "Name": "Cooking Oil",
+        "Quantity": "3 Tablespoons"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Ground Black Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      }
+    ],
+    "Instructions": [
+      "Heat Oil In A Pan And Saut\u00E9 Garlic And Onion.",
+      "Add Corned Beef And Saut\u00E9 For 3 To 5 Minutes. Remove From Pan And Let Cool.",
+      "Crack Eggs Into A Large Mixing Bowl, Add Salt And Pepper, And Beat Until Well Combined.",
+      "Add Saut\u00E9ed Corned Beef And Chopped Green Onions To The Eggs. Stir To Mix, Ensuring Corned Beef Is Cooled.",
+      "Heat A Frying Pan, Add 1 Tablespoon Cooking Oil Or Spray With Cooking Oil Spray.",
+      "Scoop \u00BD To \u00BE Cups Of The Mixture Into The Pan And Cook For 3 Minutes On Medium Heat.",
+      "Flip The Omelet Using A Spatula And Cook The Other Side For 2 To 3 Minutes.",
+      "Transfer To A Serving Plate And Serve."
+    ],
+    "ScalingFactor": 0,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "Filipino"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Arroz Caldo",
+    "ServingSize": "Big (8\u002B pax)",
+    "TotalTime": "1 Hour",
+    "Description": "A Comforting Filipino Rice Porridge With Chicken, Ginger, And Hard-Boiled Eggs, Garnished With Green Onions And Calamansi.",
+    "Ingredients": [
+      {
+        "Name": "Chicken",
+        "Quantity": "2 lbs, Cut Into Serving Pieces"
+      },
+      {
+        "Name": "Rice",
+        "Quantity": "1 \u00BD Cups, Uncooked"
+      },
+      {
+        "Name": "Maggi Magic Chicken Cube",
+        "Quantity": "1 Piece"
+      },
+      {
+        "Name": "Water",
+        "Quantity": "34 Ounces"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "8 Cloves, Chopped"
+      },
+      {
+        "Name": "Onions",
+        "Quantity": "3 Pieces, Chopped"
+      },
+      {
+        "Name": "Hard-Boiled Eggs",
+        "Quantity": "5 Pieces"
+      },
+      {
+        "Name": "Green Onions",
+        "Quantity": "1 Cup, Chopped"
+      },
+      {
+        "Name": "Ginger",
+        "Quantity": "3 Thumbs, Julienned"
+      },
+      {
+        "Name": "Safflower Kasubha",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Lemon Or Calamansi",
+        "Quantity": "1 Lemon Or 4 Pieces"
+      },
+      {
+        "Name": "Fish Sauce",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Ground Black Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Cooking Oil",
+        "Quantity": "3 Tablespoons"
+      }
+    ],
+    "Instructions": [
+      "In A Pot, Heat Cooking Oil And Saut\u00E9 Garlic, Onion, And Julienned Ginger.",
+      "Add Chicken And Saut\u00E9 Until The Outer Layer Turns Golden Brown.",
+      "Add Uncooked Rice And Saut\u00E9 For 1 Minute.",
+      "Pour In Water And Bring To A Boil.",
+      "Add Maggi Magic Chicken Cube, Stir, And Simmer Until Rice Is Fully Cooked, Stirring Occasionally To Prevent Sticking.",
+      "Add Safflower Kasubha And Season With Fish Sauce And Black Pepper. Stir.",
+      "Add Hard-Boiled Eggs.",
+      "Transfer To A Bowl, Top With Garlic, Green Onions, And Squeeze Calamansi Or Lemon Over It."
+    ],
+    "ScalingFactor": 1.5,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "Filipino"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Pork Adobo",
+    "ServingSize": "Medium (4-7 pax)",
+    "TotalTime": "1 Hour 30 Minutes",
+    "Description": "A Classic Filipino Dish Featuring Pork Belly Simmered In Soy Sauce, Vinegar, And Spices.",
+    "Ingredients": [
+      {
+        "Name": "Pork Belly",
+        "Quantity": "2 lbs"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Dried Bay Leaves",
+        "Quantity": "5 Pieces"
+      },
+      {
+        "Name": "Vinegar",
+        "Quantity": "4 Tablespoons"
+      },
+      {
+        "Name": "Soy Sauce",
+        "Quantity": "\u00BD Cup"
+      },
+      {
+        "Name": "Peppercorn",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Water",
+        "Quantity": "2 Cups"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Based On User\u0027s Preference"
+      }
+    ],
+    "Instructions": [
+      "Combine Pork Belly, Soy Sauce, And Garlic, Then Marinate For At Least 1 Hour.",
+      "Heat A Pot, Add Marinated Pork Belly, And Cook For A Few Minutes.",
+      "Pour In Remaining Marinade, Including Garlic.",
+      "Add Water, Peppercorn, And Dried Bay Leaves, Then Bring To A Boil. Simmer For 40 Minutes To 1 Hour.",
+      "Add Vinegar And Simmer For 12 To 15 Minutes.",
+      "Add Salt To Taste And Serve."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "Filipino"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Pork Menudo",
+    "ServingSize": "Big (8\u002B pax)",
+    "TotalTime": "1 Hour 15 Minutes",
+    "Description": "A Hearty Filipino Stew With Pork, Liver, Hotdogs, And Vegetables In A Tomato-Based Sauce.",
+    "Ingredients": [
+      {
+        "Name": "Pork",
+        "Quantity": "2 lbs"
+      },
+      {
+        "Name": "Pig Liver",
+        "Quantity": "\u00BC lb"
+      },
+      {
+        "Name": "Potatoes",
+        "Quantity": "1 Cup, Diced"
+      },
+      {
+        "Name": "Carrot",
+        "Quantity": "1 Piece, Cubed"
+      },
+      {
+        "Name": "Soy Sauce",
+        "Quantity": "\u00BD Cup"
+      },
+      {
+        "Name": "Lemon",
+        "Quantity": "\u00BD Piece"
+      },
+      {
+        "Name": "Onion",
+        "Quantity": "1 Piece, Chopped"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "3 Cloves, Minced"
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Tomato Sauce",
+        "Quantity": "\u00BE Cup"
+      },
+      {
+        "Name": "Water",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Hotdogs",
+        "Quantity": "4 Pieces, Sliced Diagonally"
+      },
+      {
+        "Name": "Cooking Oil",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Dried Bay Leaves",
+        "Quantity": "2 To 3 Pieces"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      }
+    ],
+    "Instructions": [
+      "Combine Pork, Soy Sauce, And Lemon In A Bowl. Marinate For At Least 1 Hour.",
+      "Heat Oil In A Pan And Saut\u00E9 Garlic And Onion.",
+      "Add Marinated Pork And Cook For 5 To 7 Minutes.",
+      "Pour In Tomato Sauce, Water, And Add Bay Leaves. Bring To A Boil And Simmer For 30 Minutes To 1 Hour, Adding Water As Needed.",
+      "Add Liver And Hotdogs. Cook For 5 Minutes.",
+      "Add Potatoes, Carrots, Sugar, Salt, And Pepper. Stir And Cook For 8 To 12 Minutes.",
+      "Serve And Enjoy."
+    ],
+    "ScalingFactor": 1.5,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "Filipino"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Pork Sinigang",
+    "ServingSize": "Medium (4-7 pax)",
+    "TotalTime": "1 Hour 30 Minutes",
+    "Description": "A Tangy Filipino Sour Soup With Pork Belly And Fresh Vegetables, Flavored With Tamarind.",
+    "Ingredients": [
+      {
+        "Name": "Pork Belly",
+        "Quantity": "2 lbs"
+      },
+      {
+        "Name": "Young Tamarind",
+        "Quantity": "1 lb"
+      },
+      {
+        "Name": "Water Spinach",
+        "Quantity": "1 Bunch, Chopped"
+      },
+      {
+        "Name": "String Beans",
+        "Quantity": "8 Pieces, Cut Into 2-Inch Pieces"
+      },
+      {
+        "Name": "Eggplants",
+        "Quantity": "2 Pieces, Sliced"
+      },
+      {
+        "Name": "Daikon Radish",
+        "Quantity": "1 Piece"
+      },
+      {
+        "Name": "Okras",
+        "Quantity": "8 Pieces"
+      },
+      {
+        "Name": "Tomatoes",
+        "Quantity": "2 Pieces, Sliced Into Wedges"
+      },
+      {
+        "Name": "Long Green Pepper",
+        "Quantity": "2 Pieces"
+      },
+      {
+        "Name": "Onion",
+        "Quantity": "1 Piece, Sliced Into Wedges"
+      },
+      {
+        "Name": "Water",
+        "Quantity": "2 Quarts"
+      },
+      {
+        "Name": "Fish Sauce",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Ground Black Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      }
+    ],
+    "Instructions": [
+      "Boil Young Tamarind In 2 Quarts Of Water For 40 Minutes. Filter The Broth Using A Sieve And Squeeze Tamarind To Extract Remaining Juices.",
+      "Pour Tamarind Broth Into A Cooking Pot. Bring To A Boil, Then Add Onion, Pork Belly, And Half The Tomatoes.",
+      "Skim Off Floating Scums, Add 1 Tablespoon Fish Sauce, Cover, And Simmer For 1 Hour.",
+      "Add Daikon Radish And Eggplants. Cook For 5 Minutes.",
+      "Add Long Green Pepper, String Beans, Remaining Tomatoes, And Okra. Cook For 3 Minutes.",
+      "Add Chopped Water Spinach Stalks, Season With Fish Sauce And Black Pepper, And Cook For 2 Minutes.",
+      "Add Water Spinach Leaves, Cover, And Turn Off Heat. Let Residual Heat Cook Leaves For 3 Minutes Before Serving."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "Filipino"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Pork Steak",
+    "ServingSize": "Medium (4-7 pax)",
+    "TotalTime": "1 Hour",
+    "Description": "Tender Pork Chops Marinated In Soy Sauce And Lime, Pan-Fried And Simmered With Onions.",
+    "Ingredients": [
+      {
+        "Name": "Pork Chops",
+        "Quantity": "4 Pieces"
+      },
+      {
+        "Name": "Soy Sauce",
+        "Quantity": "5 Tablespoons"
+      },
+      {
+        "Name": "Lime Or Calamansi",
+        "Quantity": "2 Pieces"
+      },
+      {
+        "Name": "Cooking Oil",
+        "Quantity": "\u00BD Cup"
+      },
+      {
+        "Name": "Onions",
+        "Quantity": "2 Pieces, Sliced"
+      },
+      {
+        "Name": "Water",
+        "Quantity": "1 \u00BD Cups"
+      },
+      {
+        "Name": "Granulated White Sugar",
+        "Quantity": "\u00BD Teaspoon"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      }
+    ],
+    "Instructions": [
+      "Combine Pork Chops, Soy Sauce, And Lime Or Calamansi Juice In A Bowl Or Resealable Bag. Marinate For At Least 1 Hour.",
+      "Heat A Pan And Pour In Cooking Oil.",
+      "Pan-Fry Marinated Pork Chops On Medium Heat For 3 Minutes Per Side.",
+      "Remove Excess Oil. Pour In Remaining Marinade And Water, Then Bring To A Boil. Simmer For 45 Minutes Or Until Pork Is Tender, Adding Water As Needed.",
+      "Add Sugar, Salt, And Pepper, Then Stir.",
+      "Add Sliced Onions And Cook For 3 Minutes More.",
+      "Transfer To A Serving Plate And Serve."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "Filipino"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Calico Pepper Frittata",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "20 Minutes",
+    "Description": "An Italian-Style Frittata With Colorful Bell Peppers And Romano Cheese, Perfect For Breakfast.",
+    "Ingredients": [
+      {
+        "Name": "Large Eggs",
+        "Quantity": "5 Pieces"
+      },
+      {
+        "Name": "Egg Substitute",
+        "Quantity": "1 \u00BC Cups"
+      },
+      {
+        "Name": "Grated Romano Cheese",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "\u00BD Teaspoon"
+      },
+      {
+        "Name": "Pepper",
+        "Quantity": "\u215B Teaspoon"
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Sweet Red Pepper",
+        "Quantity": "1 Medium, Chopped"
+      },
+      {
+        "Name": "Green Pepper",
+        "Quantity": "1 Medium, Chopped"
+      },
+      {
+        "Name": "Jalapeno Pepper",
+        "Quantity": "1 Piece, Seeded And Chopped"
+      },
+      {
+        "Name": "Onion",
+        "Quantity": "1 Medium, Chopped"
+      },
+      {
+        "Name": "Garlic Clove",
+        "Quantity": "1 Piece, Minced"
+      }
+    ],
+    "Instructions": [
+      "In A Large Bowl, Whisk Eggs, Egg Substitute, Romano Cheese, Salt, And Pepper Until Blended.",
+      "In A Large Nonstick Skillet, Heat Oil Over Medium-High Heat. Add Peppers And Onion; Cook And Stir Until Tender.",
+      "Add Garlic And Cook For 1 Minute Longer.",
+      "Pour In Egg Mixture. Mixture Should Set Immediately At Edges.",
+      "Cook, Uncovered, For 8-10 Minutes Or Until Eggs Are Completely Set, Pushing Cooked Portions Toward The Center And Letting Uncooked Eggs Flow Underneath.",
+      "Cut Into Wedges And Serve."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "Italian"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Sweet Cream Ricotta Pancakes",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "30 Minutes",
+    "Description": "Fluffy Italian-Inspired Pancakes Made With Ricotta Cheese, Served With A Warm Berry Maple Syrup.",
+    "Ingredients": [
+      {
+        "Name": "Ricotta Cheese",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Buttermilk",
+        "Quantity": "\u00BE Cup"
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": "2 Pieces"
+      },
+      {
+        "Name": "Vanilla",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Flour",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": "4 Tablespoons"
+      },
+      {
+        "Name": "Baking Powder",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "\u00BC Teaspoon"
+      },
+      {
+        "Name": "Butter",
+        "Quantity": "For Skillet"
+      },
+      {
+        "Name": "Butter",
+        "Quantity": "\u00BC Cup, Melted"
+      },
+      {
+        "Name": "Real Maple Syrup",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Blueberries Or Raspberries",
+        "Quantity": "1 Cup"
+      }
+    ],
+    "Instructions": [
+      "In A Large Bowl, Mix Ricotta Cheese, Buttermilk, Eggs, And Vanilla Until Combined.",
+      "Carefully Fold In Flour, Sugar, Baking Powder, And Salt, Stirring Until Just Combined, Avoiding Over-Mixing.",
+      "Heat A Skillet Over Medium Heat. Add A Pat Of Butter And Wait For It To Sizzle.",
+      "Pour Batter In \u00BD Cup Portions And Cook Until Golden Brown On Each Side.",
+      "For Berry Maple Syrup: In A Saucepan Over Medium-Low Heat, Melt Butter, Add Syrup And Berries, And Heat For 3-4 Minutes Until It Starts To Bubble.",
+      "Remove Syrup From Heat And Serve With Pancakes."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "Italian"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Italian Meatballs In Cream Sauce",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "1 Hour",
+    "Description": "Juicy Italian Meatballs Baked And Simmered In A Creamy Tomato Sauce With Pancetta.",
+    "Ingredients": [
+      {
+        "Name": "Ground Beef",
+        "Quantity": "9 Ounces"
+      },
+      {
+        "Name": "Ground Pork",
+        "Quantity": "9 Ounces"
+      },
+      {
+        "Name": "Large Egg",
+        "Quantity": "1 Piece"
+      },
+      {
+        "Name": "Bread Crumbs",
+        "Quantity": "3 Tablespoons"
+      },
+      {
+        "Name": "Parmesan Cheese",
+        "Quantity": "\u00BE Cup, Freshly Grated"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "1 Clove, Minced"
+      },
+      {
+        "Name": "Fresh Parsley",
+        "Quantity": "1 Tablespoon, Finely Chopped"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "\u00BD Teaspoon"
+      },
+      {
+        "Name": "Black Pepper",
+        "Quantity": "1-2 Dashes"
+      },
+      {
+        "Name": "Milk",
+        "Quantity": "4-5 Tablespoons"
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": "3 Tablespoons"
+      },
+      {
+        "Name": "Shallot",
+        "Quantity": "\u00BD-1 Piece, Chopped"
+      },
+      {
+        "Name": "Pancetta",
+        "Quantity": "\u00BD Cup, Cubed Or Chopped"
+      },
+      {
+        "Name": "Tomato Passata",
+        "Quantity": "2 Cups"
+      },
+      {
+        "Name": "Cream",
+        "Quantity": "\u00BE Cup"
+      },
+      {
+        "Name": "Fresh Parsley",
+        "Quantity": "1 Teaspoon, Finely Chopped"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "\u00BC Teaspoon"
+      },
+      {
+        "Name": "Black Pepper",
+        "Quantity": "2 Dashes"
+      },
+      {
+        "Name": "Parmesan Cheese",
+        "Quantity": "3-4 Tablespoons, Freshly Grated"
+      }
+    ],
+    "Instructions": [
+      "Line A Baking Sheet With Parchment Paper.",
+      "In A Large Bowl, Mix Ground Beef, Pork, Egg, Bread Crumbs, Parmesan, Garlic, Parsley, Salt, And Pepper Until Almost Combined. Slowly Add Milk Until The Mixture Is Moist And Holds Together.",
+      "Form Into 22 Meatballs, Place On The Baking Sheet, Cover With Plastic Wrap, And Refrigerate For 30 Minutes.",
+      "Preheat Oven To 350\u00B0F (180\u00B0C).",
+      "Remove Meatballs From Fridge, Remove Plastic Wrap, And Bake For 20 Minutes.",
+      "In A Large Skillet, Heat Olive Oil, Add Shallot And Pancetta, And Cook Until Pancetta Starts To Brown.",
+      "Add Tomato Passata And Cook For 10 Minutes. Add Cream And Cook Until Thickened. Add Parsley, Salt, And Pepper, And Cook For 1 Minute.",
+      "Add Baked Meatballs To The Sauce, Gently Combine, And Cook For 1-2 Minutes.",
+      "Serve Topped With Chopped Parsley And Parmesan Cheese."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "Italian"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Ricotta, Sausage And Radicchio Pasta",
+    "ServingSize": "Small (1-3 Pax)",
+    "TotalTime": "30 Minutes",
+    "Description": "A Flavorful Italian Pasta Dish With Creamy Ricotta, Sausage, And Radicchio.",
+    "Ingredients": [
+      {
+        "Name": "Olive Oil",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Italian Sausages",
+        "Quantity": "2 Pieces, Casing Removed And Chopped"
+      },
+      {
+        "Name": "Radicchio",
+        "Quantity": "2\u00BD Cups, Coarsely Chopped"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "1-2 Cloves, Minced"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "\u00BC Teaspoon"
+      },
+      {
+        "Name": "Black Pepper",
+        "Quantity": "1-2 Dashes"
+      },
+      {
+        "Name": "Water Or Vegetable Broth",
+        "Quantity": "\u00BD Cup"
+      },
+      {
+        "Name": "Ricotta Cheese",
+        "Quantity": "\u00BD Cup"
+      },
+      {
+        "Name": "Cooked Pasta",
+        "Quantity": "3-4 Cups"
+      },
+      {
+        "Name": "Pasta Water",
+        "Quantity": "6 Tablespoons, Divided"
+      }
+    ],
+    "Instructions": [
+      "Cook Pasta In A Large Pot Of Salted Water Until Al Dente.",
+      "In A Small Bowl, Mix Ricotta Cheese With 2 Tablespoons Pasta Water Until Creamy.",
+      "In A Large Skillet, Heat Olive Oil, Add Sausage Pieces, And Brown.",
+      "Add Chopped Radicchio, Garlic, Salt, Pepper, And \u00BD Cup Water Or Broth. Cook Covered On Low/Medium Heat For 10 Minutes.",
+      "Uncover And Cook Until Water Evaporates.",
+      "Stir In Ricotta Mixture, Add Pasta And 4 Tablespoons Pasta Water, Increase Heat To High, And Toss For 1 Minute.",
+      "Serve Immediately With Freshly Grated Parmesan Cheese."
+    ],
+    "ScalingFactor": 0.5,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "Italian"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Lasagna Meatless",
+    "ServingSize": "Big (8\u002B Pax)",
+    "TotalTime": "1 Hour",
+    "Description": "A Hearty Italian Vegetarian Lasagna With Layers Of Ricotta, Mozzarella, And Pasta Sauce.",
+    "Ingredients": [
+      {
+        "Name": "Lasagna Noodles",
+        "Quantity": "1 Box"
+      },
+      {
+        "Name": "Ricotta Cheese",
+        "Quantity": "2 Lbs"
+      },
+      {
+        "Name": "Shredded Mozzarella",
+        "Quantity": "6-8 Oz"
+      },
+      {
+        "Name": "Grated Romano Cheese",
+        "Quantity": "\u00BE Cup"
+      },
+      {
+        "Name": "Dried Parsley Flakes",
+        "Quantity": "\u00BC Cup"
+      },
+      {
+        "Name": "Pasta Sauce",
+        "Quantity": "48 Oz"
+      }
+    ],
+    "Instructions": [
+      "Preheat Oven To 375\u00B0F.",
+      "Cook Lasagna Noodles According To Package Instructions, Adding 1 Tablespoon Olive Oil To Water. Slightly Undercook Noodles.",
+      "In A Large Bowl, Mix Parsley, Ricotta, \u00BE Of The Mozzarella, And Romano Cheese.",
+      "Drain And Rinse Noodles With Cool Water.",
+      "In A 11\u00D77 Or 13\u00D79 Baking Dish, Spread A Layer Of Sauce.",
+      "Lay A Layer Of Noodles, Then Sauce, Then Cheese. Repeat, Ending With Noodles And Sauce, Covering All Exposed Noodles.",
+      "Cover With Foil (Shiny Side Down) And Bake For 35-45 Minutes Until Heated Through And Sauce Is Bubbling.",
+      "Sprinkle Remaining Mozzarella On Top And Bake For 5-10 Minutes Until Melted.",
+      "Let Cool For 10 Minutes Before Serving."
+    ],
+    "ScalingFactor": 1.5,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "Italian"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Spinach Manicotti",
+    "ServingSize": "Big (8\u002B Pax)",
+    "TotalTime": "1 Hour",
+    "Description": "Italian Manicotti Shells Stuffed With A Spinach And Cheese Filling, Baked In Pasta Sauce.",
+    "Ingredients": [
+      {
+        "Name": "Manicotti Shells",
+        "Quantity": "12 Pieces"
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Pasta Sauce",
+        "Quantity": "4 Cups"
+      },
+      {
+        "Name": "Ricotta",
+        "Quantity": "1 \u00BD Cups"
+      },
+      {
+        "Name": "Romano Cheese",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Shredded Mozzarella",
+        "Quantity": "\u00BD Cup"
+      },
+      {
+        "Name": "Frozen Chopped Spinach",
+        "Quantity": "12 Oz, Thawed And Drained"
+      },
+      {
+        "Name": "Dried Parsley",
+        "Quantity": "\u00BC Cup"
+      },
+      {
+        "Name": "Garlic Powder",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Egg",
+        "Quantity": "1 Piece"
+      },
+      {
+        "Name": "Cracked Black Pepper",
+        "Quantity": "\u215B Teaspoon"
+      }
+    ],
+    "Instructions": [
+      "Preheat Oven To 400\u00B0F.",
+      "Boil 4 Quarts Of Water And Cook Manicotti Shells For 9-10 Minutes, Then Drain And Cool.",
+      "Spread Butter Or Olive Oil On The Bottom Of A Baking Dish, Then Spread Almost Half The Pasta Sauce.",
+      "Thaw Spinach And Squeeze To Remove Excess Liquid.",
+      "In A Mixing Bowl, Combine Half The Cheese With Spinach, Parsley, Garlic Powder, Egg, And Black Pepper To Make Filling.",
+      "Fill Each Manicotti Shell With The Spinach Filling.",
+      "Place Manicotti In A Single Layer In The Baking Dish. Add Sauce To Each Layer And Top With Remaining Cheese.",
+      "Cover And Bake For 40 Minutes Or Until Sauce Is Bubbling And Manicotti Is Soft."
+    ],
+    "ScalingFactor": 1.5,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "Italian"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Chinese Doughnut Sticks (Youtiao)",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "3 Hours",
+    "Description": "Crispy Chinese Fried Dough Sticks, Perfect For Breakfast Or Snacking.",
+    "Ingredients": [
+      {
+        "Name": "All-Purpose Flour",
+        "Quantity": "400 G"
+      },
+      {
+        "Name": "Baking Powder",
+        "Quantity": "2 Teaspoons"
+      },
+      {
+        "Name": "Baking Soda",
+        "Quantity": "\u00BC Teaspoon"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "\u00BD Teaspoon"
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": "2 Pieces, Lightly Beaten, Plus Water To 250G"
+      },
+      {
+        "Name": "Cooking Oil",
+        "Quantity": "2 Tablespoons, Plus Some For Coating"
+      },
+      {
+        "Name": "Flour",
+        "Quantity": "For Dusting"
+      },
+      {
+        "Name": "Oil",
+        "Quantity": "For Deep-Frying"
+      }
+    ],
+    "Instructions": [
+      "With A Stand Mixer, Combine Flour, Baking Powder, Baking Soda, Salt, Egg-Water Mixture, And Oil. Knead On Low Speed For 8 Minutes. Remove Dough With Oiled Hands.",
+      "Manually, Mix Ingredients Into A Rough Dough, Rest For 15 Minutes, Then Press And Fold Until Smooth.",
+      "Divide Dough Into Two Portions, Shape Into Balls, Coat With Oil, And Cover With Cling Film. Rest For 2-4 Hours Or Refrigerate Overnight, Bringing To Room Temperature Before Use.",
+      "Heat Oil For Deep Frying.",
+      "Flatten Dough Into Rectangles (10\u00D725 Cm), Cut Into 10 Strips Each, And Stack Strips In Pairs, Pressing With A Chopstick To Stick Together.",
+      "Once Oil Reaches 190\u00B0C (374\u00B0F), Lower Heat, Stretch Dough, And Fry, Rolling Continuously Until Golden. Drain On Paper Towels.",
+      "Repeat For Remaining Dough, Frying Two Sticks At A Time."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "Chinese"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Steamed Bao Buns",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "2 Hours",
+    "Description": "Soft Chinese Steamed Buns Filled With Seasoned Pork And Vegetables.",
+    "Ingredients": [
+      {
+        "Name": "All-Purpose Flour",
+        "Quantity": "300 G"
+      },
+      {
+        "Name": "Dried Yeast",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Cooking Oil",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Lukewarm Water",
+        "Quantity": "140 Ml"
+      },
+      {
+        "Name": "Minced Pork",
+        "Quantity": "150 G"
+      },
+      {
+        "Name": "Light Soy Sauce",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Oyster Sauce",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Ground Sichuan Pepper",
+        "Quantity": "1 Pinch"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "\u00BC Teaspoon"
+      },
+      {
+        "Name": "Water Or Unsalted Stock",
+        "Quantity": "4 Tablespoons"
+      },
+      {
+        "Name": "Cooking Oil",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Carrot",
+        "Quantity": "150 G, Grated"
+      },
+      {
+        "Name": "Onion",
+        "Quantity": "1 Small, Finely Chopped"
+      },
+      {
+        "Name": "Coriander",
+        "Quantity": "2 Tablespoons, Finely Chopped"
+      }
+    ],
+    "Instructions": [
+      "Mix Flour, Yeast, Sugar, And Oil In A Bowl. Gradually Add Water While Mixing, Then Knead Into A Smooth Dough.",
+      "Cover With A Damp Tea Towel And Let Rise In A Warm Place Until Doubled (40 Minutes To 1.5 Hours).",
+      "Mix Pork, Soy Sauce, Oyster Sauce, Salt, And Sichuan Pepper. Gradually Add Water/Stock, Stirring Constantly.",
+      "Stir-Fry Grated Carrot And Onion In Oil Until Softened, Then Add To Pork With Coriander.",
+      "Knead Dough To Original Size, Divide Into 12 Portions, And Roll Into Disk-Like Wrappers.",
+      "Place Filling In The Center Of Each Wrapper And Fold Into A Bao Shape. Rest For 15 Minutes.",
+      "Place Buns With Parchment Paper In A Steamer Basket, Leaving 2 Cm Space. Steam Over High Heat With Cold Water, Then Reduce To Medium-Low When Boiling. Cook For 15-18 Minutes."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "Chinese"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Orange Chicken",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "30 Minutes",
+    "Description": "Crispy Fried Chicken Tossed In A Tangy Orange Sauce, Garnished With Green Onions And Cilantro.",
+    "Ingredients": [
+      {
+        "Name": "Orange Juice",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": "\u00BD Cup"
+      },
+      {
+        "Name": "Rice Vinegar",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Soy Sauce",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Ginger",
+        "Quantity": "\u00BD Teaspoon, Minced"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "\u00BD Teaspoon, Minced"
+      },
+      {
+        "Name": "Red Chili Flakes",
+        "Quantity": "\u00BD Teaspoon"
+      },
+      {
+        "Name": "Cornstarch",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Chili Garlic Sauce",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Orange",
+        "Quantity": "1 Piece, Zested"
+      },
+      {
+        "Name": "Flour",
+        "Quantity": "\u2153 Cup"
+      },
+      {
+        "Name": "Cornstarch",
+        "Quantity": "\u2153 Cup"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": "3 Pieces, Beaten"
+      },
+      {
+        "Name": "Chicken Breasts",
+        "Quantity": "4 Pieces, Cubed"
+      },
+      {
+        "Name": "Vegetable Oil",
+        "Quantity": "3-5 Cups"
+      },
+      {
+        "Name": "Green Onions",
+        "Quantity": "2 Tablespoons, Chopped"
+      },
+      {
+        "Name": "Cilantro",
+        "Quantity": "2 Tablespoons, Chopped"
+      }
+    ],
+    "Instructions": [
+      "In A Saucepan, Combine Orange Juice, Sugar, Rice Vinegar, Soy Sauce, Ginger, Garlic, And Red Chili Flakes. Simmer Over Medium Heat.",
+      "Stir In 1 Tablespoon Cornstarch And Simmer Until Thickened. Remove From Heat And Mix In Chili Garlic Sauce And Orange Zest. Set Aside.",
+      "Combine Flour, \u2153 Cup Cornstarch, And Salt In One Bowl. Beat Eggs In Another Bowl.",
+      "Dredge Chicken Cubes In Egg, Then Flour Mixture.",
+      "Heat Oil In A Pan Or Wok Over Medium-High Heat Until Boiling. Deep Fry Chicken In Small Batches For 4-5 Minutes Until Crispy And Golden. Drain On Paper Towels.",
+      "Toss Chicken In Orange Sauce And Top With Green Onions And Cilantro.",
+      "Serve Immediately."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "Chinese"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Kung Pao Chicken",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "40 Minutes",
+    "Description": "A Spicy Chinese Stir-Fry With Chicken, Peanuts, And Vegetables In A Savory Sauce.",
+    "Ingredients": [
+      {
+        "Name": "Soy Sauce",
+        "Quantity": "3 \u00BD Tablespoons, Divided"
+      },
+      {
+        "Name": "Red Wine",
+        "Quantity": "4 Tablespoons"
+      },
+      {
+        "Name": "Cornstarch",
+        "Quantity": "2 Tablespoons, Divided"
+      },
+      {
+        "Name": "Chicken",
+        "Quantity": "1 \u00BD Pounds, Boneless, Skinless, Cubed"
+      },
+      {
+        "Name": "Balsamic Vinegar",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": "6 \u00BD Tablespoons, Divided"
+      },
+      {
+        "Name": "Ginger Powder",
+        "Quantity": "\u00BD Tablespoon"
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": "1 \u00BD Tablespoons"
+      },
+      {
+        "Name": "Red Chili Flakes",
+        "Quantity": "\u00BD Tablespoon"
+      },
+      {
+        "Name": "Water",
+        "Quantity": "\u2153 Cup"
+      },
+      {
+        "Name": "Red Bell Pepper",
+        "Quantity": "1 Piece, Sliced"
+      },
+      {
+        "Name": "Celery",
+        "Quantity": "2 Stalks, Chopped"
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": "3 Cloves, Minced"
+      },
+      {
+        "Name": "Green Onion",
+        "Quantity": "1 Cup, Chopped"
+      },
+      {
+        "Name": "Roasted Peanuts",
+        "Quantity": "\u2153 Cup"
+      }
+    ],
+    "Instructions": [
+      "Combine 1 \u00BD Tablespoons Soy Sauce, Red Wine, And 1 Tablespoon Cornstarch In A Bowl. Marinate Chicken In The Fridge For At Least 20 Minutes.",
+      "In Another Bowl, Mix Balsamic Vinegar, 2 Tablespoons Soy Sauce, 4 Tablespoons Olive Oil, Ginger Powder, 1 Tablespoon Cornstarch, Sugar, Red Chili Flakes, And Water. Set Aside.",
+      "Heat 2 \u00BD Tablespoons Olive Oil In A Skillet Over Medium-High Heat. Saut\u00E9 Peppers And Celery Until Softened, Then Remove And Set Aside.",
+      "Saut\u00E9 Chicken In The Skillet Until Cooked On All Sides.",
+      "Add Garlic And Green Onions, Stir, And Saut\u00E9 Until Aromatic.",
+      "Add Peppers, Celery, And Sauce To The Skillet. Bring To A Gentle Boil And Stir In Peanuts.",
+      "Serve With A Side Dish."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "Chinese"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Potstickers (Chinese Dumplings)",
+    "ServingSize": "Big (8\u002B Pax)",
+    "TotalTime": "45 Minutes",
+    "Description": "Crispy And Steamed Chinese Dumplings Filled With Shrimp, Beef, And Vegetables.",
+    "Ingredients": [
+      {
+        "Name": "Raw Shrimp",
+        "Quantity": "1 Pound, Peeled And Deveined"
+      },
+      {
+        "Name": "Ground Beef",
+        "Quantity": "4 Pounds"
+      },
+      {
+        "Name": "Ginger Root",
+        "Quantity": "1 Tablespoon, Minced"
+      },
+      {
+        "Name": "Shallot",
+        "Quantity": "1 Piece, Minced"
+      },
+      {
+        "Name": "Green Onions",
+        "Quantity": "1 Bunch, Chopped"
+      },
+      {
+        "Name": "Napa Cabbage",
+        "Quantity": "3 Leaves, Chopped"
+      },
+      {
+        "Name": "Soy Sauce",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Asian Sesame Oil",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "White Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "White Sugar",
+        "Quantity": "1 Pinch"
+      },
+      {
+        "Name": "Gyoza/Potsticker Wrappers",
+        "Quantity": "1 (10 Ounce) Package"
+      },
+      {
+        "Name": "Vegetable Oil",
+        "Quantity": "For Frying"
+      },
+      {
+        "Name": "Water",
+        "Quantity": "\u00BC Cup"
+      }
+    ],
+    "Instructions": [
+      "Process Shrimp In A Food Processor Until Finely Ground, Then Transfer To A Large Bowl.",
+      "Process Ground Beef In Batches Until Fine, Then Add To Shrimp.",
+      "Add Ginger, Shallot, Green Onions, Napa Cabbage, Soy Sauce, Sesame Oil, Salt, White Pepper, And Sugar. Mix Thoroughly.",
+      "Place A Scant Teaspoon Of Filling In The Center Of A Wrapper. Dampen Edges With A Wet Finger, Fold Into A Half-Moon, And Seal With Pleats. Refrigerate Filled Wrappers On A Parchment-Lined Baking Sheet.",
+      "Heat Oil In A Large Nonstick Skillet With A Lid Over Medium Heat. Fry Potstickers, Flat-Side Down, Until Golden, 1\u20132 Minutes.",
+      "Turn Dumplings, Add \u00BC Cup Water, Cover, And Steam For 5\u20137 Minutes Until Water Nearly Evaporates And Dumplings Fry Again.",
+      "Uncover And Cook For 2\u20133 Minutes Until Water Is Gone And Wrappers Shrink Tightly Onto Filling."
+    ],
+    "ScalingFactor": 2,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "Chinese"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Authentic Chinese Egg Rolls",
+    "ServingSize": "Big (8\u002B Pax)",
+    "TotalTime": "1 Hour 30 Minutes",
+    "Description": "Crispy Chinese Egg Rolls Filled With Pork, Cabbage, And Vegetables.",
+    "Ingredients": [
+      {
+        "Name": "Vegetable Oil",
+        "Quantity": "4 Teaspoons, Divided"
+      },
+      {
+        "Name": "Large Eggs",
+        "Quantity": "3 Pieces, Beaten"
+      },
+      {
+        "Name": "Cabbage",
+        "Quantity": "1 Medium Head, Finely Shredded"
+      },
+      {
+        "Name": "Carrot",
+        "Quantity": "\u00BD Piece, Julienned"
+      },
+      {
+        "Name": "Chinese Barbequed Or Roasted Pork",
+        "Quantity": "1 Pound, Cut Into Matchsticks"
+      },
+      {
+        "Name": "Shredded Bamboo Shoots",
+        "Quantity": "1 (8 Ounce) Can"
+      },
+      {
+        "Name": "Dried Wood Ear Mushroom",
+        "Quantity": "1 Cup, Rehydrated"
+      },
+      {
+        "Name": "Green Onions",
+        "Quantity": "2 Pieces, Thinly Sliced"
+      },
+      {
+        "Name": "Soy Sauce",
+        "Quantity": "2 \u00BD Teaspoons"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Monosodium Glutamate (MSG)",
+        "Quantity": "\u00BD Teaspoon"
+      },
+      {
+        "Name": "Egg Roll Wrappers",
+        "Quantity": "1 (14 Ounce) Package"
+      },
+      {
+        "Name": "Egg White",
+        "Quantity": "1 Piece, Beaten"
+      },
+      {
+        "Name": "Oil",
+        "Quantity": "4 Cups, For Frying"
+      }
+    ],
+    "Instructions": [
+      "Heat 1 Teaspoon Vegetable Oil In A Wok Over Medium Heat. Cook Beaten Eggs Without Stirring Until Firm, Flip, And Cook For 20 Seconds. Slice Into Thin Strips And Set Aside.",
+      "Heat Remaining Vegetable Oil In A Wok Over High Heat. Add Cabbage And Carrot, Cook For 2 Minutes To Wilt.",
+      "Add Pork, Bamboo Shoots, Mushroom, Green Onions, Soy Sauce, Salt, Sugar, And MSG. Cook Until Vegetables Soften, About 6 Minutes. Stir In Egg Strips, Spread On A Pan, And Refrigerate For 1 Hour.",
+      "Place 3 Tablespoons Of Filling On The Bottom Third Of An Egg Roll Wrapper. Brush Top Edges With Egg White, Fold Bottom Corner Over Filling, Roll To Halfway, Fold Sides, And Roll To Seal.",
+      "Heat 6 Inches Of Oil In A Wok Or Deep-Fryer To 350\u00B0F (175\u00B0C).",
+      "Fry Egg Rolls 3\u20134 At A Time For 5\u20137 Minutes Until Golden Brown. Drain On Paper Towels."
+    ],
+    "ScalingFactor": 2,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "Chinese"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Vanilla French Toast",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "20 Minutes",
+    "Description": "Classic American French Toast With A Hint Of Vanilla And Cardamom, Served With Your Choice Of Toppings.",
+    "Ingredients": [
+      {
+        "Name": "Thick Cut French, Challah, Or Brioche Bread",
+        "Quantity": "8 Slices"
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": "4 Pieces"
+      },
+      {
+        "Name": "Whole Milk",
+        "Quantity": "\u00BC Cup"
+      },
+      {
+        "Name": "Vanilla Extract Or Vanilla Bean Paste",
+        "Quantity": "1 Teaspoon"
+      },
+      {
+        "Name": "Cardamom",
+        "Quantity": "\u00BC Teaspoon"
+      },
+      {
+        "Name": "Baking Powder",
+        "Quantity": "\u00BE Teaspoon"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Pinch"
+      },
+      {
+        "Name": "Butter",
+        "Quantity": "For Frying"
+      }
+    ],
+    "Instructions": [
+      "Preheat A 12-Inch Cast Iron Skillet Over Medium Heat.",
+      "Whisk Eggs, Milk, Vanilla, Cardamom, Baking Powder, And Salt In A Medium Mixing Bowl.",
+      "Pour \u00BC Of The Custard Mixture Into A Plate Or Shallow Bowl. Dip Each Bread Slice For 2 Seconds Per Side, Flipping Twice.",
+      "Add 1\u20132 Teaspoons Butter To The Heated Pan And Let It Melt.",
+      "Fry Dipped Bread Slices For 2\u20133 Minutes Per Side Until Medium Golden Brown, Adjusting Heat If Needed.",
+      "Repeat For Remaining Slices.",
+      "Serve With Fresh Fruit, Nuts, Powdered Sugar, Maple Syrup, Or Whipped Cream."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "American"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Bacon And Egg Pancake",
+    "ServingSize": "Medium (4-7 Pax)",
+    "TotalTime": "30 Minutes",
+    "Description": "Fluffy American Pancakes Topped With Crispy Bacon And Scrambled Eggs, Drizzled With Maple Syrup.",
+    "Ingredients": [
+      {
+        "Name": "All-Purpose Flour",
+        "Quantity": "2 Cups"
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Baking Powder",
+        "Quantity": "4 Teaspoons"
+      },
+      {
+        "Name": "Large Eggs",
+        "Quantity": "2 Pieces"
+      },
+      {
+        "Name": "Milk",
+        "Quantity": "2 Cups"
+      },
+      {
+        "Name": "Butter",
+        "Quantity": "\u00BD Cup, Melted"
+      },
+      {
+        "Name": "Vanilla",
+        "Quantity": "2 Teaspoons"
+      },
+      {
+        "Name": "Bacon",
+        "Quantity": "4 Slices, Cut In Half"
+      },
+      {
+        "Name": "Butter",
+        "Quantity": "2 Tablespoons"
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": "4 Pieces"
+      },
+      {
+        "Name": "Maple Syrup",
+        "Quantity": "For Garnish"
+      },
+      {
+        "Name": "Strawberries",
+        "Quantity": "For Garnish"
+      }
+    ],
+    "Instructions": [
+      "Preheat Oven To 200\u00B0F And Place Paper Towels On One Side Of A Cookie Sheet.",
+      "Combine Flour, Sugar, And Baking Powder In A Mixing Bowl.",
+      "In Another Bowl, Mix 2 Eggs, Milk, Melted Butter, And Vanilla, Then Stir Into Flour Mixture Until Just Combined. Let Batter Sit.",
+      "Cook Bacon Halves In A Skillet Over Medium-High Heat Until Done. Place On Cookie Sheet And Keep Warm In Oven.",
+      "Melt 1 Tablespoon Butter On A Griddle Or Skillet Over Medium-High Heat. Pour \u00BC Cup Batter Portions And Cook Until Bubbles Form, Then Flip And Cook Until Golden.",
+      "Transfer Pancakes To Cookie Sheet To Keep Warm.",
+      "Beat 4 Eggs, Melt 1 Tablespoon Butter In Skillet, Add Eggs With A Pinch Of Salt, And Stir Until Just Set And Fluffy.",
+      "Assemble By Dividing Pancakes Between Plates, Drizzling With Maple Syrup, Topping With Bacon And Eggs, And Garnishing With A Strawberry."
+    ],
+    "ScalingFactor": 1,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "American"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Apple And Bacon Grilled Cheese",
+    "ServingSize": "Small (1-3 Pax)",
+    "TotalTime": "10 Minutes",
+    "Description": "A Savory American Grilled Cheese Sandwich With Cheddar, Apple Slices, And Bacon.",
+    "Ingredients": [
+      {
+        "Name": "Cracked Wheat Bread",
+        "Quantity": "2 Slices"
+      },
+      {
+        "Name": "Aged Cheddar Cheese",
+        "Quantity": "2 Thin Slices"
+      },
+      {
+        "Name": "Honeycrisp Apple",
+        "Quantity": "2 Slices"
+      },
+      {
+        "Name": "Cooked Bacon Strips",
+        "Quantity": "2 Pieces"
+      }
+    ],
+    "Instructions": [
+      "Preheat A Sandwich/Panini Press According To Manufacturer\u2019s Instructions.",
+      "Place One Slice Of Bread On A Work Surface. Top With 1 Slice Cheese, Apple Slices, Bacon, And Another Slice Of Cheese. Place Remaining Bread Slice On Top.",
+      "Cook Sandwich In The Preheated Panini Press Until Bread Is Lightly Toasted And Cheese Begins To Melt, About 5 Minutes."
+    ],
+    "ScalingFactor": 0.5,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "American"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Smoked Salmon Toast",
+    "ServingSize": "Big (8\u002B Pax)",
+    "TotalTime": "15 Minutes",
+    "Description": "A Light American Lunch Dish With Smoked Salmon, Whipped Ricotta Or Cottage Cheese, And Fresh Toppings On Toasted Bread.",
+    "Ingredients": [
+      {
+        "Name": "Large Slices Bread Or Crostini",
+        "Quantity": "4-6 Pieces"
+      },
+      {
+        "Name": "Whipped Ricotta Or Cottage Cheese",
+        "Quantity": "1 Recipe"
+      },
+      {
+        "Name": "Smoked Salmon Or Lox",
+        "Quantity": "8 Ounces"
+      },
+      {
+        "Name": "Red Onion",
+        "Quantity": "\u00BC Piece, Sliced Or Chopped"
+      },
+      {
+        "Name": "Capers",
+        "Quantity": "\u00BC Cup, Drained"
+      },
+      {
+        "Name": "Fresh Dill Sprigs",
+        "Quantity": "Based On User\u0027s Preference"
+      }
+    ],
+    "Instructions": [
+      "Toast The Bread Or Prepare Crostini.",
+      "Make Whipped Ricotta Or Cottage Cheese, Seasoning Cottage Cheese With Salt And Pepper To Taste.",
+      "Top Each Toast With Smoked Salmon, Red Onion, Capers, And Fresh Dill Sprigs. Add Black Pepper If Desired."
+    ],
+    "ScalingFactor": 2,
+    "MealType": [
+      "Lunch"
+    ],
+    "CuisineType": [
+      "American"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Chicken Parmesan",
+    "ServingSize": "Big (8\u002B Pax)",
+    "TotalTime": "45 Minutes",
+    "Description": "A Classic American-Italian Dish With Breaded Chicken Breasts, Marinara Sauce, And Melted Cheese, Served Over Pasta.",
+    "Ingredients": [
+      {
+        "Name": "Pasta",
+        "Quantity": "16 Ounces"
+      },
+      {
+        "Name": "Chicken Breast",
+        "Quantity": "1-1 \u00BD Pounds, Butterflied"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Large Eggs",
+        "Quantity": "2 Pieces, Lightly Beaten"
+      },
+      {
+        "Name": "Parmesan Cheese",
+        "Quantity": "1 Cup, Grated"
+      },
+      {
+        "Name": "Panko Breadcrumbs",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": "\u00BC-\u2153 Cup"
+      },
+      {
+        "Name": "Pasta Sauce",
+        "Quantity": "24 Ounces"
+      },
+      {
+        "Name": "Mozzarella Cheese",
+        "Quantity": "8 Ounces"
+      }
+    ],
+    "Instructions": [
+      "Cook Pasta According To Package Instructions. Drain, Cover, And Set Aside.",
+      "Preheat Oven To 450\u00B0F.",
+      "Cut 6-9 Thin Slices Of Mozzarella Cheese And Grate The Rest. Grate 1 Cup Parmesan, Reserving Half For Breading.",
+      "Prepare Two Shallow Dishes: One With Beaten Eggs, The Other With \u00BD Cup Parmesan And Panko Breadcrumbs.",
+      "Butterfly Chicken, Pound Until Thin, And Season With Salt And Pepper.",
+      "Dip Chicken In Egg Wash, Then Coat With Parmesan-Panko Mixture.",
+      "Heat Olive Oil In A Large Frying Pan Over Medium Heat. Fry Chicken Until Golden Brown, About 3-5 Minutes Per Side.",
+      "Spread 2-3 Tablespoons Pasta Sauce In A 9\u00D713-Inch Casserole Dish. Place Fried Chicken In The Dish, Coat With Remaining Sauce, Top With Mozzarella Slices, And Sprinkle With Grated Mozzarella And Parmesan.",
+      "Bake For 15 Minutes Or Until Cheese Is Melted. Serve Over Pasta, Optionally Garnished With Fresh Basil."
+    ],
+    "ScalingFactor": 2,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "American"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Ham and Potato Casserole",
+    "ServingSize": "Big (8\u002B Pax)",
+    "TotalTime": "1 Hour",
+    "Description": "A Comforting American Casserole With Ham, Potatoes, And Cheese In A Creamy Sauce.",
+    "Ingredients": [
+      {
+        "Name": "Olive Oil",
+        "Quantity": "To Brush The Pan"
+      },
+      {
+        "Name": "Ham",
+        "Quantity": "1 Pound, Diced"
+      },
+      {
+        "Name": "Cream Of Chicken Soup",
+        "Quantity": "1 (10.5-Ounce) Can"
+      },
+      {
+        "Name": "Sour Cream",
+        "Quantity": "1 Cup"
+      },
+      {
+        "Name": "Salt",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Black Pepper",
+        "Quantity": "Based On User\u0027s Preference"
+      },
+      {
+        "Name": "Cheddar Cheese",
+        "Quantity": "1 \u00BD Cups, Shredded, Divided"
+      },
+      {
+        "Name": "Green Onions",
+        "Quantity": "\u2153 Cup, Chopped"
+      },
+      {
+        "Name": "Ranch Dressing Mix",
+        "Quantity": "1 Tablespoon"
+      },
+      {
+        "Name": "Bacon Bits",
+        "Quantity": "For Topping"
+      },
+      {
+        "Name": "Frozen Diced Potatoes",
+        "Quantity": "1 (28-Ounce) Bag, Thawed"
+      }
+    ],
+    "Instructions": [
+      "Preheat Oven To 375\u00B0F And Brush A Casserole Dish With Olive Oil.",
+      "Combine Thawed Potatoes, Ham, Cream Of Chicken Soup, Sour Cream, 1 Cup Shredded Cheese, Green Onions, And Ranch Dressing Mix In A Large Bowl. Season With Salt And Pepper.",
+      "Spread Mixture Evenly In The Baking Dish And Top With Remaining Cheese And Bacon Bits.",
+      "Bake For 40-45 Minutes Or Until Potatoes Are Tender And Mixture Is Bubbly."
+    ],
+    "ScalingFactor": 2,
+    "MealType": [
+      "Dinner"
+    ],
+    "CuisineType": [
+      "American"
+    ],
+    "IsDeletable": false
+  },
+  {
+    "Name": "Omelette",
+    "ServingSize": "Small (1-3 Pax)",
+    "TotalTime": "10 Minutes",
+    "Description": "Yummy Fried Egg",
+    "Ingredients": [
+      {
+        "Name": "Egg",
+        "Quantity": "1 Egg"
+      }
+    ],
+    "Instructions": [
+      "1. Fry The Egg"
+    ],
+    "ScalingFactor": 0,
+    "MealType": [
+      "Breakfast"
+    ],
+    "CuisineType": [
+      "Filipino"
+    ],
+    "IsDeletable": true
+  }
+]

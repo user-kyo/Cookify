@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|C:\\Users\\Railey Zuasola\\Desktop\\cookify\\cookify\\function.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|solutionrelative:cookify\\function.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|c:\\users\\railey zuasola\\desktop\\cookify\\cookify\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|solutionrelative:cookify\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|c:\\users\\railey zuasola\\desktop\\cookify\\cookify\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|solutionrelative:cookify\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|c:\\users\\railey zuasola\\desktop\\cookify\\cookify\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E0870308-03CD-4F31-979D-DA8AC352EC17}|Cookify\\Cookify.vbproj|solutionrelative:cookify\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 189,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form4.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Form4.vb",
+              "RelativeDocumentMoniker": "Cookify\\Form4.vb",
+              "ToolTip": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Form4.vb [Design]",
+              "RelativeToolTip": "Cookify\\Form4.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-29T04:26:21.906Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Form2.vb",
+              "RelativeDocumentMoniker": "Cookify\\Form2.vb",
+              "ToolTip": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Form2.vb",
+              "RelativeToolTip": "Cookify\\Form2.vb",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwEgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-29T04:13:06.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Form2.vb",
+              "RelativeDocumentMoniker": "Cookify\\Form2.vb",
+              "ToolTip": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Form2.vb [Design]",
+              "RelativeToolTip": "Cookify\\Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-29T03:59:51.885Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 151,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Function.vb",
+              "DocumentMoniker": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Function.vb",
+              "RelativeDocumentMoniker": "Cookify\\Function.vb",
+              "ToolTip": "C:\\Users\\Railey Zuasola\\Desktop\\cookify\\Cookify\\Function.vb",
+              "RelativeToolTip": "Cookify\\Function.vb",
+              "ViewState": "AgIAAL0BAAAAAAAAAAAAAMkBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-28T06:47:28.951Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
